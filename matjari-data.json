@@ -1,0 +1,132 @@
+{
+  "users": [],
+  "sessions": {},
+  "items": [
+    {
+      "id": 1,
+      "section": "pokemon",
+      "group": "Vmax",
+      "name": "Vmax",
+      "key": "",
+      "price": 10,
+      "stock": 10,
+      "gold": false,
+      "image": ""
+    },
+    {
+      "id": 2,
+      "section": "pokemon",
+      "group": "Single",
+      "name": "Single",
+      "key": "",
+      "price": 10,
+      "stock": 12,
+      "gold": false,
+      "image": ""
+    },
+    {
+      "id": 3,
+      "section": "pokemon",
+      "group": "Vstar",
+      "name": "Vstar",
+      "key": "",
+      "price": 10,
+      "stock": 10,
+      "gold": false,
+      "image": ""
+    },
+    {
+      "id": 4,
+      "section": "pokemon",
+      "group": "Tag Team",
+      "name": "Tag Team",
+      "key": "",
+      "price": 10,
+      "stock": 8,
+      "gold": false,
+      "image": ""
+    },
+    {
+      "id": 5,
+      "section": "pokemon",
+      "group": "Charizard",
+      "name": "Charizard",
+      "key": "",
+      "price": 10,
+      "stock": 6,
+      "gold": false,
+      "image": ""
+    },
+    {
+      "id": 6,
+      "section": "pokemon",
+      "group": "Pikachu/Raikou/Luxray",
+      "name": "Pikachu/Raikou/Luxray",
+      "key": "",
+      "price": 10,
+      "stock": 6,
+      "gold": false,
+      "image": ""
+    },
+    {
+      "id": 7,
+      "section": "pokemon",
+      "group": "Basic (normal)",
+      "name": "Basic (normal)",
+      "key": "",
+      "price": 10,
+      "stock": 20,
+      "gold": false,
+      "image": ""
+    },
+    {
+      "id": 8,
+      "section": "pokemon",
+      "group": "Basic (yellow border)",
+      "name": "Basic (yellow border)",
+      "key": "",
+      "price": 10,
+      "stock": 12,
+      "gold": false,
+      "image": ""
+    },
+    {
+      "id": 9,
+      "section": "football",
+      "group": "Football packs",
+      "name": "Football pack",
+      "key": "footPack",
+      "price": 10,
+      "stock": 30,
+      "gold": false,
+      "image": ""
+    },
+    {
+      "id": 10,
+      "section": "pokemon",
+      "group": "Gold",
+      "name": "Gold packs poké",
+      "key": "goldPoke",
+      "price": 100,
+      "stock": 3,
+      "gold": true,
+      "image": ""
+    },
+    {
+      "id": 11,
+      "section": "football",
+      "group": "Gold",
+      "name": "Gold football packs",
+      "key": "goldFoot",
+      "price": 100,
+      "stock": 1,
+      "gold": true,
+      "image": ""
+    }
+  ],
+  "orders": [],
+  "messages": [],
+  "ownerRegistered": false,
+  "nextId": 12,
+  "coupons": []
+}
